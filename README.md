@@ -3,7 +3,7 @@ Password: 12345
 
 
 
-!\[Tampilan Halaman Kontak](Kontak.png)
+![Tampilan Halaman Kontak](Kontak.png)
 
 
 
@@ -13,7 +13,7 @@ Password: 12345
 
 
 
-!\[Tampilan login](Login.png)
+![Tampilan login](Login.png)
 
 
 
